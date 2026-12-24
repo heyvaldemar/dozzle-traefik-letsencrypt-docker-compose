@@ -7,9 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-### Changed
-
-- **`amir20/dozzle:v11.6.5` moved to `amir20/dozzle:v11.6.6`.** The freshness check reported the lag; the deploy job booted the stack on the new image before this landed.
+_(no unreleased changes yet)_
 
 ## [2.1.37] - 2026-12-23
 
